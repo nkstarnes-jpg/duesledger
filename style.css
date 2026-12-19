@@ -162,13 +162,18 @@ a { color: var(--navy); }
 .hero {
   background: linear-gradient(180deg, var(--bg-alt), var(--bg));
   border-bottom: 1px solid var(--line);
-  padding: 56px 0 64px;
+  padding: 0 0 64px;
 }
 .hero-inner {
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
   gap: 44px;
   align-items: center;
+  padding-top: 40px;
+}
+@media (max-width: 640px) {
+  .hero-inner { padding-top: 28px; }
+  .hero { padding-bottom: 44px; }
 }
 .eyebrow {
   text-transform: uppercase;
