@@ -39,6 +39,50 @@ body {
 }
 
 h1, h2, h3 { color: var(--navy); line-height: 1.2; margin: 0 0 0.5em; }
+
+/* ---------- hero photo banner ---------- */
+.hero-photo {
+  position: relative;
+  line-height: 0;
+}
+.hero-photo img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  object-position: center 62%;
+  display: block;
+}
+.hero-photo-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 64px 20px 22px;
+  background: linear-gradient(to top, rgba(10, 31, 56, 0.78), rgba(10, 31, 56, 0));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  line-height: 1.25;
+}
+.hero-photo-name {
+  color: #fff;
+  font-size: 52px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-shadow: 0 2px 14px rgba(10, 31, 56, 0.45);
+}
+.hero-photo-tag {
+  color: #eaf1f8;
+  font-size: 19px;
+  font-weight: 600;
+  text-shadow: 0 1px 8px rgba(10, 31, 56, 0.5);
+}
+@media (max-width: 640px) {
+  .hero-photo img { height: 250px; }
+  .hero-photo-name { font-size: 38px; }
+  .hero-photo-tag { font-size: 16px; }
+}
 p { margin: 0 0 1em; }
 a { color: var(--navy); }
 
